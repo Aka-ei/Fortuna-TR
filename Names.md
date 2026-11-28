@@ -7,14 +7,15 @@ Tablolarda bulunmayan bir isimle karşılaştığınızda önce aşağıdaki son
 
 ## Mekanik isimleri
 
-| İngilizce     | Japonca (PID)  | Türkçe        |
-| ------------- | -------------- | ------------- |
-| Ability       | スキル         | Beceri        |
-| Combat Art    | 戦技           | Cenk Sanatı   |
-| Blaze Art     | ブレイズアーツ | Alaz Sanatı   |
-| Blaze Ability | ブレイズスキル | Alaz Becerisi |
-| Renown        | 名声Lv.        | Şöhret        |
-| Relief        | 救世Lv.        | Şan           |
+| İngilizce       | Japonca (PID)  | Türkçe          |
+| --------------- | -------------- | --------------- |
+| Ability         | スキル         | Beceri          |
+| Combat Art      | 戦技           | Cenk Sanatı     |
+| Blaze Art       | ブレイズアーツ | Alaz Sanatı     |
+| Blaze Ability   | ブレイズスキル | Alaz Becerisi   |
+| Renown          | 名声Lv.        | Şöhret          |
+| Relief          | 救世Lv.        | Şan             |
+| Celestial Wells | 天柱           | Semavi Sütunlar |
 
 ## Kişi isimleri
 
