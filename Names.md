@@ -5,6 +5,17 @@ Tablolarda bulunmayan bir isimle karşılaştığınızda önce aşağıdaki son
 - Dini ve tarihi figür isimlerinde Türkçe karşılığı kullanılır.
 - Oyunun kendi dilinden isimler(Orchel ve ay isimleri gibi) çevrilmez.
 
+## Mekanik isimleri
+
+| İngilizce     | Japonca (PID)  | Türkçe        |
+| ------------- | -------------- | ------------- |
+| Ability       | スキル         | Beceri        |
+| Combat Art    | 戦技           | Cenk Sanatı   |
+| Blaze Art     | ブレイズアーツ | Alaz Sanatı   |
+| Blaze Ability | ブレイズスキル | Alaz Becerisi |
+| Renown        | 名声Lv.        | Şöhret        |
+| Relief        | 救世Lv.        | Şan           |
+
 ## Kişi isimleri
 
 İsimler eğer mitolojik veya dini isimlerse mümkün olduğunca Türkçe'ye çevirilir. İstisnalar kaideyi bozmaz.
@@ -104,6 +115,7 @@ The White Bird
 | -------------------- | ---------------- | ----------------- | ------------------- |
 | Dagda                | ダグザ           | Daguza            | Dagda               |
 | Dagdan Empire        | ダグザ帝国       | Daguza Teikoku    | Dagda İmparatorluğu |
+| Dagsion              | ダグシオン       | Dagshion          | Dagsion             |
 | Kingdom of Saramis   | サラミス王国     | Saramisu ōkoku    | Salamis Krallığı    |
 | Kingdom of Arago     | アラゴ王国       | Arago ōkoku       | Aragon Krallığı     |
 | Kingdom of Brezarant | ブレザラント王国 | Burezaranto ōkoku | Brezarant Krallığı  |
@@ -123,6 +135,7 @@ TODO
 
 ## Diğer isimler
 
-| İngilizce    | Japonca            | Romaji                | Türkçe                                            |
-| ------------ | ------------------ | --------------------- | ------------------------------------------------- |
-| Heroic Games | ダグシオン大剣闘祭 | Dagushion daikentōsai | Dagsion Kahramanlık Oyunları/Kahramanlık Oyunları |
+| İngilizce       | Japonca            | Romaji                | Türkçe                                            |
+| --------------- | ------------------ | --------------------- | ------------------------------------------------- |
+| Heroic Games    | ダグシオン大剣闘祭 | Dagushion daikentōsai | Dagsion Kahramanlık Oyunları/Kahramanlık Oyunları |
+| Obelisk Chamber |                    |                       | Dikit Mahzeni                                     |
