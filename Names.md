@@ -16,6 +16,7 @@ Tablolarda bulunmayan bir isimle karşılaştığınızda önce aşağıdaki son
 | Renown          | 名声Lv.        | Şöhret          |
 | Relief          | 救世Lv.        | Şan             |
 | Celestial Wells | 天柱           | Semavi Sütunlar |
+| Divine Sand     | 天刻の白沙      | İlahi Akkum     |
 
 ## Kişi isimleri
 
