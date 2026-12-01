@@ -12,11 +12,13 @@ Tablolarda bulunmayan bir isimle karşılaştığınızda önce aşağıdaki son
 | Ability         | スキル         | Beceri          |
 | Combat Art      | 戦技           | Cenk Sanatı     |
 | Blaze Art       | ブレイズアーツ | Alaz Sanatı     |
+| Overblaze       |                | Alazlanma       |
 | Blaze Ability   | ブレイズスキル | Alaz Becerisi   |
 | Renown          | 名声Lv.        | Şöhret          |
 | Relief          | 救世Lv.        | Şan             |
 | Celestial Wells | 天柱           | Semavi Sütunlar |
-| Divine Sand     | 天刻の白沙      | İlahi Akkum     |
+| Divine Sand     | 天刻の白沙     | İlahi Akkum     |
+| Recovery        |                | Nekahet         |
 
 ## Kişi isimleri
 
